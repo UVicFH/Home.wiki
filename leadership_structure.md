@@ -32,9 +32,9 @@ Elec - Vehicle Communications:
 * Write CAN firmware or assist project teams
 * Educate others on networking purposes and execution
 
-Mech - Chassis:
+Mech - Frame:
 * Liaise with other mech & elec leads on chassis contraints/requirments
-* Design & fabricate chassis
+* Design & fabricate frame
 
 Mech - Suspension:
 * Design, source, & integrate suspension
