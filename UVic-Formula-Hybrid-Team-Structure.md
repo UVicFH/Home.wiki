@@ -1,4 +1,6 @@
-Below is the proposed formula hybrid leadership structure & their respective responsibilities
+![](https://www.lucidchart.com/publicSegments/view/1a33951c-81b8-446b-997b-871aff1ea30b/image.png)
+
+UVic Formula Hybrid team leadership structure & responsibilities:
 
 # Team Manager:
 * Ensure project process is followed (i.e. proposal, design, review, fab, testing, integration)
