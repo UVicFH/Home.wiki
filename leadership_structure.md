@@ -33,7 +33,7 @@ Electrical - Vehicle Communications:
 * Educate others on networking purposes and execution
 
 Mechanical - CAD Master Assembly Project Manager:
-* Coming Soon
+* Description Coming Soon
 
 Mechanical - Frame:
 * Liaise with other mech & elec leads on chassis contraints/requirments
@@ -51,7 +51,7 @@ Mechanical - Powertrain:
 * Shifting system
 
 Mechanical - Aerodynamics:
-* Coming Soon
+* Description Coming Soon
 
 Mechanical - Packaging/Mounts:
 * Work with other leads & project leads on packing requirements
@@ -70,10 +70,10 @@ Mechatronics - Controls:
 * Implement planned features correctly with sufficient documentation
 
 Software - Infotainment System:
-* Coming Soon
+* Description Coming Soon
 
 Software - Telemetry:
-* Coming Soon
+* Description Coming Soon
 
 Business - Financial:
 * Keep track of team bank accounts
@@ -82,7 +82,7 @@ Business - Financial:
 * Work with leads on grant proposals
 
 Business - Human Resources:
-* Coming Soon
+* Description Coming Soon
 
 Business - Marketing:
 * Manage crowd funding campaign
