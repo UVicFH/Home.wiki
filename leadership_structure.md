@@ -1,6 +1,6 @@
 Below is the proposed formula hybrid leadership structure & their respective responsibilities
 
-Project Manager:
+Team Manager:
 * Ensure project process is followed (i.e. proposal, design, review, fab, testing, integration)
 * Ensure projects are appropriately broken into tasks & sub-tasks
 * Ensure project milestones are met
