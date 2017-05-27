@@ -10,7 +10,7 @@ Team Manager:
 * Facilitate communication across disciplines
 * Ensure projects receive adequate documentation and master assembly is up to date
 
-Elec - Low Voltage:
+Electrical - Low Voltage:
 * Low voltage electronics
 * Power distribution boards
 * Vehicle electrical harness
@@ -18,7 +18,7 @@ Elec - Low Voltage:
 * Vehicle sensors
 * Dashboard visualization and construction
 
-Elec - High voltage:
+Electrical - High voltage:
 * Accumulator pack
 * AMS
 * Isolation
@@ -26,34 +26,40 @@ Elec - High voltage:
 * High voltage wiring
 * Motor & controller
 
-Elec - Vehicle Communications:
+Electrical - Vehicle Communications:
 * Maintaining CAN ID records & candb
 * Managing CAN test bench
 * Write CAN firmware or assist project teams
 * Educate others on networking purposes and execution
 
-Mech - Frame:
+Mechanical - CAD Master Assembly Project Manager:
+* Coming Soon
+
+Mechanical - Frame:
 * Liaise with other mech & elec leads on chassis contraints/requirments
 * Design & fabricate frame
 
-Mech - Suspension:
+Mechanical - Suspension:
 * Design, source, & integrate suspension
 * Tune suspension
 * Prepare suspension for test days & competition
 
-Mech - Powertrain:
+Mechanical - Powertrain:
 * Tune & maintain engine
 * Maintain engine maintenance log
 * Address engine bay mechanics as necessary (e.g. differential engine cooling)
 * Shifting system
 
-Mech - Packaging:
+Mechanical - Aerodynamics Project Manager:
+* Coming Soon
+
+Mechanical - Packaging/Mounts:
 * Work with other leads & project leads on packing requirements
 * Design packaging components
 * Ensure packaging components are easy to integrate & remove
 * Work with Fabrication Lead to hand-off drawings
 
-Mech - Fabrication:
+Mechanical - Fabrication:
 * Machine
 * Ensure drawings are correct
 
@@ -63,11 +69,20 @@ Controls:
 * Work with appropriate leads during tuning processes
 * Implement planned features correctly with sufficient documentation
 
+Software - Infotainment System Project Manager:
+* Coming Soon
+
+Software - Telemetry Project Manager:
+* Coming Soon
+
 Business - Financial:
 * Keep track of team bank accounts
 * Ultimately responsible for team budget
 * Manage receipts and reimbursements
 * Work with leads on grant proposals
+
+Business - Human Resources:
+* Coming Soon
 
 Business - Marketing:
 * Manage crowd funding campaign
