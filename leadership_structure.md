@@ -50,7 +50,7 @@ Mechanical - Powertrain:
 * Address engine bay mechanics as necessary (e.g. differential engine cooling)
 * Shifting system
 
-Mechanical - Aerodynamics Project Manager:
+Mechanical - Aerodynamics:
 * Coming Soon
 
 Mechanical - Packaging/Mounts:
@@ -63,16 +63,16 @@ Mechanical - Fabrication:
 * Machine
 * Ensure drawings are correct
 
-Controls:
+Mechatronics - Controls:
 * Document/log all changes made to controls model
 * Calibrate controls with new components
 * Work with appropriate leads during tuning processes
 * Implement planned features correctly with sufficient documentation
 
-Software - Infotainment System Project Manager:
+Software - Infotainment System:
 * Coming Soon
 
-Software - Telemetry Project Manager:
+Software - Telemetry:
 * Coming Soon
 
 Business - Financial:
