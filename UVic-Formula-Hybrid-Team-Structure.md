@@ -3,6 +3,7 @@
 UVic Formula Hybrid team leadership structure & responsibilities:
 
 # Team Manager:
+
 * Ensure project process is followed (i.e. proposal, design, review, fab, testing, integration)
 * Ensure projects are appropriately broken into tasks & sub-tasks
 * Ensure project milestones are met
@@ -14,7 +15,7 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 
 # Electrical
 
-## Low Voltage Manager:
+### Low Voltage Manager:
 * Low voltage electronics
 * Power distribution boards
 * Vehicle electrical harness
@@ -22,7 +23,7 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 * Vehicle sensors
 * Dashboard visualization and construction
 
-## High voltage Manager:
+### High voltage Manager:
 * Accumulator pack
 * AMS
 * Isolation
@@ -30,7 +31,7 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 * High voltage wiring
 * Motor & controller
 
-## Vehicle Communications Manager:
+### Vehicle Communications Manager:
 * Maintaining CAN ID records & candb
 * Managing CAN test bench
 * Write CAN firmware or assist project teams
@@ -38,40 +39,40 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 
 # Mechanical
 
-## CAD Master Assembly Manager:
+### CAD Master Assembly Manager:
 * Description Coming Soon
 
-## Frame Manager:
+### Frame Manager:
 * Liaise with other mech & elec leads on chassis contraints/requirments
 * Design & fabricate frame
 
-## Suspension Manager:
+### Suspension Manager:
 * Design, source, & integrate suspension
 * Tune suspension
 * Prepare suspension for test days & competition
 
-## Powertrain Manager:
+### Powertrain Manager:
 * Tune & maintain engine
 * Maintain engine maintenance log
 * Address engine bay mechanics as necessary (e.g. differential engine cooling)
 * Shifting system
 
-## Aerodynamics Manager:
+### Aerodynamics Manager:
 * Description Coming Soon
 
-## Packaging/Mounts Manager:
+### Packaging/Mounts Manager:
 * Work with other leads & project leads on packing requirements
 * Design packaging components
 * Ensure packaging components are easy to integrate & remove
 * Work with Fabrication Lead to hand-off drawings
 
-## Fabrication Manager:
+### Fabrication Manager:
 * Machine
 * Ensure drawings are correct
 
 # Controls
 
-## Controls Manager:
+### Controls Manager:
 * Document/log all changes made to controls model
 * Calibrate controls with new components
 * Work with appropriate leads during tuning processes
@@ -79,24 +80,24 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 
 # Software
 
-## Infotainment Manager:
+### Infotainment Manager:
 * Description Coming Soon
 
-## Telemetry Manager:
+### Telemetry Manager:
 * Description Coming Soon
 
 # Business and Administration
 
-## Financial Manager:
+### Financial Manager:
 * Keep track of team bank accounts
 * Ultimately responsible for team budget
 * Manage receipts and reimbursements
 * Work with leads on grant proposals
 
-## Human Resources Manager:
+### Human Resources Manager:
 * Description Coming Soon
 
-## Marketing Manager:
+### Marketing Manager:
 * Manage crowd funding campaign
 * Raise money for team via events and sponsorships
 * Build & maintain sponsorship package
