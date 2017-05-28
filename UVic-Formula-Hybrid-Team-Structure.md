@@ -77,7 +77,7 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 * Work with appropriate leads during tuning processes
 * Implement planned features correctly with sufficient documentation
 
-Software Systems
+# Software Systems
 
 ## Infotainment Manager:
 * Description Coming Soon
