@@ -69,7 +69,7 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 * Machine
 * Ensure drawings are correct
 
-# Mechatronics
+# Controls
 
 ## Controls Manager:
 * Document/log all changes made to controls model
