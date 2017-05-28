@@ -12,7 +12,7 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 * Facilitate communication across disciplines
 * Ensure projects receive adequate documentation and master assembly is up to date
 
-# Electrical Systems
+# Electrical
 
 ## Low Voltage Manager:
 * Low voltage electronics
@@ -36,7 +36,7 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 * Write CAN firmware or assist project teams
 * Educate others on networking purposes and execution
 
-# Mechanical Systems
+# Mechanical
 
 ## CAD Master Assembly Manager:
 * Description Coming Soon
@@ -69,7 +69,7 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 * Machine
 * Ensure drawings are correct
 
-# Mechatronics Systems
+# Mechatronics
 
 ## Controls Manager:
 * Document/log all changes made to controls model
@@ -77,7 +77,7 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 * Work with appropriate leads during tuning processes
 * Implement planned features correctly with sufficient documentation
 
-# Software Systems
+# Software
 
 ## Infotainment Manager:
 * Description Coming Soon
