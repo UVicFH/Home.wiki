@@ -87,13 +87,13 @@ Software Systems
 
 # Business and Administration
 
-## Financial Manager: Rob Kuhr
+## Financial Manager:
 * Keep track of team bank accounts
 * Ultimately responsible for team budget
 * Manage receipts and reimbursements
 * Work with leads on grant proposals
 
-## Human Resources Manager: McKenzie Nicks
+## Human Resources Manager:
 * Description Coming Soon
 
 ## Marketing Manager:
