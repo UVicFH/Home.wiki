@@ -1,5 +1,8 @@
 ![](https://www.lucidchart.com/publicSegments/view/23505e26-bc5e-4b74-b651-5dc3deb0d76d/image.png)
 
+![](https://www.lucidchart.com/publicSegments/view/584d134c-f252-43c3-bf4c-472ff5a4eef7/image.png)
+
+
 UVic Formula Hybrid team leadership structure & responsibilities:
 
 # Team Manager:
