@@ -1,4 +1,4 @@
-![](https://www.lucidchart.com/publicSegments/view/584d134c-f252-43c3-bf4c-472ff5a4eef7/image.png)
+
 
 UVic Formula Hybrid team leadership structure & responsibilities:
 
@@ -42,9 +42,9 @@ UVic Formula Hybrid team leadership structure & responsibilities:
 ### CAD Master Assembly Manager:
 * Description Coming Soon
 
-### Frame Manager:
+### Chassis Manager:
 * Liaise with other mech & elec leads on chassis contraints/requirments
-* Design & fabricate frame
+* Design & fabricate chassis
 
 ### Suspension Manager:
 * Design, source, & integrate suspension
