@@ -21,4 +21,3 @@ Our current projects for this season are:
 
 ### Project Archive
 Previous years' projects will go here. 
-* 
