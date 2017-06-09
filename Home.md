@@ -11,7 +11,6 @@ We run a 2014 KTM SX-F 250 racing engine which we've created a custom tune for u
 
 ## Projects
 Project Documentation Format seen in [[Project Template Wiki Page|Project-Template]]
-
 Teams objectives for this season can be seen in [2017-2018 Objectives](https://github.com/UVicFH/Home/wiki/2017-2018-Season-Objectives)
 
 * Create an Onboarding System [\[Issue #3\]](https://github.com/UVicFH/Home/issues/3) (ongoing)
