@@ -12,12 +12,17 @@ While your project is in progress you can keep this section as messy or clean as
 or
 
 > We decided we needed to figure this shit out [\[Issue #1\]](https://github.com/UVicFH/Home/issues/1). 
-
-### Background Info
-This section encompasses the motivation for your project as well as any information or links to sources that you used in your investigation of your scope and design plan. 
-
+### Project Proposal
+A project manager will have to present their project to the team. This section is concise as possible.
+Contents:
+- Description of proposed project
+- Project alternatives
+- Timeline
+- Budget and funding ideas
+- Team members 
+- Summary of why proposed project is a good idea and has no better alternatives
 ### Design and Production
-I can't remember what we did in this section during the meeting. This will have to be revisited. 
+This is essentially the body of your design project report. 
 
 ### Forward Thinking
 This contains any reflections you had on the project and recommendations for improvements. If you wish you did something differently or there is anything somebody redoing this down the road needs to know that hasn't already been mentioned include it here.
