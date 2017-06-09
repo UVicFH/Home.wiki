@@ -18,7 +18,7 @@ Our major season objectives are orientated around getting our club sorted out an
 Our current projects for this season are: 
 * Create an Onboarding System [\[Issue #3\]](https://github.com/UVicFH/Home/issues/3) (ongoing)
 * GitHub Setup [\[Issue #6\]](https://github.com/UVicFH/Home/issues/6) (ongoing)
-* [Link to Text](https://github.com/UVicFH/Home/wiki/Chassis---Ongoing)
+* [Chassis Ongoing](https://github.com/UVicFH/Home/wiki/Chassis---Ongoing)
 
 ### Project Archive
 Previous years' projects will go here. 
