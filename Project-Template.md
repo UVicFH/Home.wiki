@@ -6,7 +6,7 @@ This section contains any relevant background information about the project or c
 > The goal of the suspension system is to keep the tires in greatest contact with the ground at all times. This is accomplished by keeping the car level through corners with an appropriately high amount of spring force and keeping the car from bouncing over bumps with an appropriately low amount of spring force. This perfect value creates critical damping on each wheel. 
 
 ## Project Year
-You may wish to include a summary here of the project but this is optional. While your project is in progress you can keep this section as messy or clean as you wish but at the end of the project it will have to be organized in a format similar to the suggested format. As the project manager you are free to make changes to the below structure if you feel it will better meet the goal of documenting your project. Remember to link to relevant issues like so \[Issue #1 - Figure this shit out\]. The title of the issue is optional if you reference it inline like: 
+While your project is in progress you can keep this section as messy or clean as you wish but at the end of the project it will have to be organized in a format similar to the suggested format. As the project manager you are free to make changes to the below structure if you feel it will better meet the goal of documenting your project. Remember to link to relevant issues like so \[Issue #1 - Figure this shit out\]. The title of the issue is optional if you reference it inline like: 
 > We discussed the process we were going to use [\[Issue #1 - Figure this shit out\]](https://github.com/UVicFH/Home/issues/1).
 
 or
