@@ -3,7 +3,7 @@ The chassis consists of a frame and suspension. The chassis can be defined as a 
 
 2017-2018 Chassis project proposal, 
 
-#Design
+# Design
 Summary of design process.
 ##Specifications for chassis use are outlined in the Formula Hybrid competition rules.
 
