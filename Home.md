@@ -10,8 +10,8 @@ Our chassis was designed and constructed in the 2014-2015 season and has served 
 We run a 2014 KTM SX-F 250 racing engine which we've created a custom tune for using Microsquirt and our two Mustang Dynamometers to optimize power in all configurations. Our intial testing showed that we were able to generate 53hp at 12,500 rpm and 20 ft·lbs of torque at 8,600 rpm completely stock. Since then we've increased performance with more accurate tuning via Microsquirt, a Recluse centrifugal clutch, and a redesigned cooling system. 
 
 ## Projects
-Project Documentation Format seen in [[Project Template Wiki Page|Project-Template]]
-[2017-2018 Objectives](https://github.com/UVicFH/Home/wiki/2017-2018-Season-Objectives)
+Project Documentation Format seen in [[Project Template Wiki Page|Project-Template]] \n
+The Hybrid teams objectives for this season can be seen in [2017-2018 Objectives](https://github.com/UVicFH/Home/wiki/2017-2018-Season-Objectives)
 
 * Create an Onboarding System [\[Issue #3\]](https://github.com/UVicFH/Home/issues/3) (ongoing)
 * GitHub Setup [\[Issue #6\]](https://github.com/UVicFH/Home/issues/6) (ongoing)
