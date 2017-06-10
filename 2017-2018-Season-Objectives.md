@@ -50,7 +50,6 @@
 - [ ] Debug and test rear power distribution board
 - [ ] Debug and test wiring harness
 - [ ] Debug and test AMS
-- [ ] 
 
 **Competition Documents and Logistics:**
 
