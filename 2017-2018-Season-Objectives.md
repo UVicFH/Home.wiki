@@ -9,6 +9,7 @@
 - [ ] Develop procedure for working with GrabCAD
 - [ ] Develop SolidWorks tutorials for new members
 - [ ] Develop Altium tutorials for new members
+- [ ] Develop soldering tutorial
 - [ ] Organize and maintain Google Drive/Github/Slack/GrabCAD
 
 **Recruitment:**
@@ -49,6 +50,7 @@
 - [ ] Debug and test rear power distribution board
 - [ ] Debug and test wiring harness
 - [ ] Debug and test AMS
+- [ ] 
 
 **Competition Documents and Logistics:**
 
