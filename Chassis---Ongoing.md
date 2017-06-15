@@ -7,5 +7,11 @@ The chassis consists of a frame and suspension. The chassis can be defined as a 
 
 # Design
 Summary of design process.
-##Specifications for chassis use are outlined in the Formula Hybrid competition rules.
+- Review rules to find all relevant design constraints
+fhdjah
+### Review past projects
+### Study relevant literature
+### Research relevant design software
+We will use solidworks and possibly Adams car 
+Adams car would allow us to create a function that could be placed in simulink for controll system testing. The function would return specific kinematic, loading, and response data. 
 
