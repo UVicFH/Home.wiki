@@ -16,7 +16,7 @@ Teams objectives for this season can be seen in [2017-2018 Objectives](https://g
 
 * Create an Onboarding System [\[Issue #3\]](https://github.com/UVicFH/Home/issues/3) (ongoing)
 * GitHub Setup [\[Issue #6\]](https://github.com/UVicFH/Home/issues/6) (ongoing)
-* [Chassis](https://github.com/UVicFH/Home/wiki/Chassis---Ongoing)
+* [Chassis (ongoing) ](https://github.com/UVicFH/Home/wiki/Chassis---Ongoing)
 
 ### Project Archive
 Previous years' projects will go here. 
