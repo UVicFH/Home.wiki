@@ -1,7 +1,6 @@
-# UVic Formula Hybrid Wiki Main Page
 [About the Formula Hybrid Team and our car](https://github.com/UVicFH/Home/wiki/About-the-team-and-car-systems)
 
-## Projects
+# Projects
 Project Documentation Format seen in [[Project Template|Project-Template]]
 
 Teams objectives for this season can be seen in [2017-2018 Objectives](https://github.com/UVicFH/Home/wiki/2017-2018-Season-Objectives)
