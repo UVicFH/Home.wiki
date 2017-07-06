@@ -3,7 +3,7 @@
 # Projects
 [Project Documentation Format|Project-Template]]
 
-(Project Proposal Template){https://docs.google.com/document/d/1gCGhXmuH4Ydl6O9jrWOs0co3cszRyQSeBmIKT0zJ8rI/edit?usp=sharing}
+[Project Proposal Template](https://docs.google.com/document/d/1gCGhXmuH4Ydl6O9jrWOs0co3cszRyQSeBmIKT0zJ8rI/edit?usp=sharing)
 
 Teams objectives for this season can be seen in [2017-2018 Objectives](https://github.com/UVicFH/Home/wiki/2017-2018-Season-Objectives)
 
